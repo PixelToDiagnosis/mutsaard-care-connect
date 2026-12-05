@@ -39,6 +39,11 @@ const Doctors = () => {
       role: t('doctors.gp'),
       location: '2 Avenue du Forum',
     },
+    {
+      name: 'Dr Adam Gerbehaye',
+      role: t('doctors.gp.trainee'),
+      location: `59 Avenue Mutsaard - ${t('doctors.floor.second')}`,
+    },
   ];
 
   return (

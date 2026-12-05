@@ -44,6 +44,12 @@ const Appointments = () => {
       phone: '+32 2 268 40 40',
       medispring: null,
     },
+    {
+      name: 'Dr Adam Gerbehaye',
+      location: `59 Avenue Mutsaard - ${t('doctors.floor.second')}`,
+      phone: '+32 2 268 40 40',
+      medispring: null,
+    },
   ];
 
   return (
